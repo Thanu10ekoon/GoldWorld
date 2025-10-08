@@ -1,0 +1,71 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-head h1 {
+  font-size: 2.2rem;
+}
+
+.section .subtitle {
+  color: var(--color-text-muted);
+}
+
+.catalogue {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+.loader {
+  padding: 64px 0;
+  display: flex;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.order-form {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow-soft);
+  max-width: 360px;
+}
+
+.order-form input {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(31, 27, 22, 0.14);
+}
+
+.order-form .actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.order-form button {
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+  color: #1f1504;
+}
+
+.order-form button.ghost {
+  background: none;
+  border: 1px solid rgba(31, 27, 22, 0.2);
+  color: var(--color-dark);
+}

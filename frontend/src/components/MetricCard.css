@@ -1,0 +1,27 @@
+.metric-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+.metric-card .metric-title {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.06em;
+}
+
+.metric-card .metric-value {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.metric-card.accent {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.92), rgba(243, 210, 123, 0.9));
+  color: #2c1f08;
+  box-shadow: var(--shadow-card);
+}

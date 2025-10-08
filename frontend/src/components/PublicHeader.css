@@ -1,0 +1,39 @@
+.public-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.public-header .brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-dark);
+  letter-spacing: 0.06em;
+}
+
+.public-header nav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.public-header nav a {
+  font-weight: 500;
+  color: var(--color-dark);
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  transition: all 0.25s ease;
+}
+
+.public-header nav a:hover {
+  background: rgba(31, 27, 22, 0.08);
+}
+
+.public-header nav .cta {
+  background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+  color: #1f1504;
+  box-shadow: var(--shadow-card);
+}

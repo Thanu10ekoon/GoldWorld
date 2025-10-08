@@ -1,0 +1,36 @@
+.data-table {
+  border-radius: var(--radius-lg);
+  background: var(--color-card);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.data-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  text-align: left;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: rgba(31, 27, 22, 0.04);
+  padding: 14px 18px;
+  color: var(--color-text-muted);
+}
+
+.data-table td {
+  padding: 16px 18px;
+  border-top: 1px solid rgba(31, 27, 22, 0.06);
+}
+
+.data-table tr:hover td {
+  background: rgba(243, 210, 123, 0.08);
+}
+
+.data-table .empty {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 42px 18px;
+}
